@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Haberler</string>
+    <string name="favorites">Favoriler</string>
+    <string name="search">Haber ara</string>
+    <string name="search_hint">İngilizce bir kelime yazın</string>
+    <string name="close">Kapat</string>
+    <string name="back">Geri</string>
+    <string name="share">Paylaş</string>
+    <string name="add_favorite">Favorilere ekle</string>
+    <string name="remove_favorite">Favorilerden çıkar</string>
+    <string name="retry">Tekrar dene</string>
+    <string name="no_news">Haber bulunamadı.</string>
+    <string name="no_favorites">Henüz favori haberiniz yok. Bir haberdeki kalbe dokunarak ekleyebilirsiniz.</string>
+    <string name="error_load">Haberler alınamadı. İnternet bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="error_api_key">NewsAPI anahtarı bulunamadı. local.properties dosyasına NEWS_API_KEY satırını ekleyin.</string>
+
+    <string name="category_general">Gündem</string>
+    <string name="category_business">Ekonomi</string>
+    <string name="category_entertainment">Eğlence</string>
+    <string name="category_health">Sağlık</string>
+    <string name="category_science">Bilim</string>
+    <string name="category_sports">Spor</string>
+    <string name="category_technology">Teknoloji</string>
+</resources>
