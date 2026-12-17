@@ -1,43 +1,43 @@
-# Haber Uygulaması
+# Android News App
 
-Güncel haberleri kategorilere göre gösteren, arama ve favoriler özelliği olan Android uygulaması. Kotlin ve Jetpack Compose ile yazıldı.
+An Android app that shows the latest news by category, with search and favorites. Built with Kotlin and Jetpack Compose.
 
-Hazır bir eğitim projesini temel alarak geliştirdim. Temel projede haber listesi, kategoriler, arama ve haberi uygulama içinde açma vardı.
+I developed it on top of an existing tutorial project. The original project had the news list, categories, search and opening an article inside the app.
 
-## Eklenen özellikler
+## Added features
 
-- **Favoriler:** Haberler kalbe dokunarak kaydedilir, uygulama kapansa da silinmez.
-- **Paylaşma:** Haber, telefondaki diğer uygulamalarla paylaşılır.
-- **Türkçe arayüz:** Menüler, kategoriler ve uyarılar Türkçedir. Haberler İngilizce gelir.
-- **Durum ekranları:** Yükleniyor, haber bulunamadı ve bağlantı hatası ekranları, tekrar deneme düğmesi.
-- **Gizli API anahtarı:** Anahtar kodda durmaz, `local.properties` dosyasından okunur.
+- **Favorites:** Tap the heart to save an article. Saved articles stay on the phone after the app is closed.
+- **Sharing:** Share an article through other apps on the phone.
+- **Turkish interface:** Menus, categories and messages are in Turkish. The news itself is in English.
+- **Status screens:** Loading, no results and connection error screens, with a retry button.
+- **Private API key:** The key is not stored in the code. It is read from `local.properties`.
 
-## Dosyalar
+## Files
 
-`app/src/main/java/com/example/mynewsapp/` klasöründe:
+In `app/src/main/java/com/example/mynewsapp/`:
 
-| Dosya | Ne yapar? |
+| File | Purpose |
 |---|---|
-| `MainActivity.kt`, `Route.kt` | Sayfalar arası geçiş |
-| `HomePage.kt` | Haber listesi, kategoriler ve arama |
-| `FavoritesPage.kt` | Favori haberler |
-| `NewsArticlePage.kt` | Haberin kendisi |
-| `NewsComponents.kt` | Haber kartı, favori ve paylaş düğmeleri |
-| `NewsViewModel.kt` | Haberleri getirir, ekranın durumunu tutar |
-| `FavoritesStore.kt` | Favorileri telefonda saklar |
+| `MainActivity.kt`, `Route.kt` | Navigation between pages |
+| `HomePage.kt` | News list, categories and search |
+| `FavoritesPage.kt` | Saved articles |
+| `NewsArticlePage.kt` | Article view |
+| `NewsComponents.kt` | News card, favorite and share buttons |
+| `NewsViewModel.kt` | Fetches the news and holds the screen state |
+| `FavoritesStore.kt` | Stores favorites on the phone |
 
-## Kullanılan teknolojiler
+## Technologies
 
 Kotlin, Jetpack Compose, Material 3, Navigation Compose, ViewModel, LiveData, Coil, kotlinx.serialization, [NewsAPI](https://newsapi.org)
 
-## Çalıştırma
+## Running the app
 
-1. Projeyi Android Studio ile açın.
-2. [newsapi.org](https://newsapi.org) adresinden ücretsiz bir API anahtarı alın.
-3. Proje klasöründeki `local.properties` dosyasına şu satırı ekleyin:
+1. Open the project in Android Studio.
+2. Get a free API key from [newsapi.org](https://newsapi.org).
+3. Add this line to the `local.properties` file in the project folder:
 
    ```
-   NEWS_API_KEY=anahtarınız
+   NEWS_API_KEY=your_key
    ```
 
-4. Uygulamayı Android 8.0 veya üstü bir telefonda ya da emülatörde çalıştırın.
+4. Run the app on a phone or emulator with Android 8.0 or later.
